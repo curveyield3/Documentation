@@ -1,0 +1,241 @@
+{
+  "source": "https://docs.curveyield.com/",
+  "retrieved_utc_date": "2026-12-04",
+  "indices": [
+    "https://docs.curveyield.com/llms.txt",
+    "https://docs.curveyield.com/sitemap-pages.xml"
+  ],
+  "pages": [
+    {
+      "path": "docs/curveyield-more-yield.md",
+      "title": "CurveYield = More Yield",
+      "url": "https://docs.curveyield.com/curveyield-more-yield.md",
+      "bytes": 782,
+      "sha256": "989cc4747e711f7811d7534cf832f56a36fe509fa9fe397586b84e117b92a632"
+    },
+    {
+      "path": "docs/boosthub.md",
+      "title": "BoostHub",
+      "url": "https://docs.curveyield.com/boosthub.md",
+      "bytes": 1232,
+      "sha256": "a0d082c5b7f6687d7ca78321223460f2837961d5b3e5ccb906ed82d41559901b"
+    },
+    {
+      "path": "docs/boosthub/five-ways-boosthub-increases-yield.md",
+      "title": "Five Ways BoostHub Increases Yield",
+      "url": "https://docs.curveyield.com/boosthub/five-ways-boosthub-increases-yield.md",
+      "bytes": 3197,
+      "sha256": "c86572869856b1e7be005f34067df304272ece2fc703c62abb0de67d701447f5"
+    },
+    {
+      "path": "docs/boosthub/yield-enhancing-tokens.md",
+      "title": "Yield Enhancing Tokens",
+      "url": "https://docs.curveyield.com/boosthub/yield-enhancing-tokens.md",
+      "bytes": 1792,
+      "sha256": "4d299285a04fb09534410689c8ada81e0db7f10fd12e13f57c7e88429dd32ce2"
+    },
+    {
+      "path": "docs/boosthub/yield-looping-coming-soon.md",
+      "title": "Yield Looping (Coming Soon)",
+      "url": "https://docs.curveyield.com/boosthub/yield-looping-coming-soon.md",
+      "bytes": 4076,
+      "sha256": "3137be94e4a0cf974ac56a91ea49054a12a254b5755362e4cc11a153c9787f1a"
+    },
+    {
+      "path": "docs/safety.md",
+      "title": "CurveYield Security",
+      "url": "https://docs.curveyield.com/safety.md",
+      "bytes": 7287,
+      "sha256": "111c32f35bef2d85057554b6e79a34b2122009d06cf8ae650f075e4c6112f564"
+    },
+    {
+      "path": "docs/safety/overview.md",
+      "title": "CurveYield Security Overview",
+      "url": "https://docs.curveyield.com/safety/overview.md",
+      "bytes": 12182,
+      "sha256": "35472462fa9f45652bdc86724b09ae5efa8ee036fd2cc0d483470cfd9979817e"
+    },
+    {
+      "path": "docs/safety/scope-threat-modeling-code-review.md",
+      "title": "Scope, Threat Modeling & Code Review",
+      "url": "https://docs.curveyield.com/safety/scope-threat-modeling-code-review.md",
+      "bytes": 13661,
+      "sha256": "c6cd12a9077737022a12aa5ea2af0d6a8ba90adfac10d363bc39097a6436978e"
+    },
+    {
+      "path": "docs/safety/build-fork-simulation-findings-validation.md",
+      "title": "Build, Fork Simulation & Findings Validation",
+      "url": "https://docs.curveyield.com/safety/build-fork-simulation-findings-validation.md",
+      "bytes": 11486,
+      "sha256": "83be4c93707d600bf2cc93135961e0a5a79f9014fd17fbcfc690364040ea7dfe"
+    },
+    {
+      "path": "docs/safety/remediation-security-verdict-reporting.md",
+      "title": "Remediation, Audit Outcome & Reporting",
+      "url": "https://docs.curveyield.com/safety/remediation-security-verdict-reporting.md",
+      "bytes": 11886,
+      "sha256": "a470ddb34a756aeb739e5d197d219f72b7ff80018ef174ccfb7c3f7c48d12850"
+    },
+    {
+      "path": "docs/safety/audit-integrity-verification.md",
+      "title": "Audit Integrity & Verification",
+      "url": "https://docs.curveyield.com/safety/audit-integrity-verification.md",
+      "bytes": 16108,
+      "sha256": "6f56c3fe2dec671250f843b38c172c10eafc1a7094d3e4ba0619324be6dd14b7"
+    },
+    {
+      "path": "docs/curveyield-dex/why-curveyield.md",
+      "title": "Why CurveYield Is Different",
+      "url": "https://docs.curveyield.com/curveyield-dex/why-curveyield.md",
+      "bytes": 3915,
+      "sha256": "723f46e7ccd71de9faf0225ef930e6fe7b643164af4f00a0f11023810c9b7172"
+    },
+    {
+      "path": "docs/curveyield-dex/curveyield-summary.md",
+      "title": "Executive Summary",
+      "url": "https://docs.curveyield.com/curveyield-dex/curveyield-summary.md",
+      "bytes": 3853,
+      "sha256": "070508aa252eb9cbf44399c864d1ecc372f75cb5ea051417c5f860c5114032ef"
+    },
+    {
+      "path": "docs/curveyield-dex/proven-primitives.md",
+      "title": "Proven Primitives, Adaptive Innovation",
+      "url": "https://docs.curveyield.com/curveyield-dex/proven-primitives.md",
+      "bytes": 5189,
+      "sha256": "97ad28386d9f2664c90441e17bb14cde51d8564c4e577dbe283a2411a1e37bfd"
+    },
+    {
+      "path": "docs/curveyield-dex/protocol-overview.md",
+      "title": "DEX Overview",
+      "url": "https://docs.curveyield.com/curveyield-dex/protocol-overview.md",
+      "bytes": 4241,
+      "sha256": "e250e5fe1416ea98dcb238a5f43aa3f9f253cf53744e32041186232a089b8c4a"
+    },
+    {
+      "path": "docs/architecture/system-architecture.md",
+      "title": "System Architecture",
+      "url": "https://docs.curveyield.com/architecture/system-architecture.md",
+      "bytes": 3874,
+      "sha256": "2e16604eac254caa9bc3a25ce409d1f4ebe2c2b3e30a2543dc8e83cda6d3af26"
+    },
+    {
+      "path": "docs/architecture/liquidity-layer.md",
+      "title": "Liquidity Layer",
+      "url": "https://docs.curveyield.com/architecture/liquidity-layer.md",
+      "bytes": 3366,
+      "sha256": "5841156d20b504037adc14b2d5083d42bf9515a0fa43cf642c5566e4b4bbadea"
+    },
+    {
+      "path": "docs/architecture/vault-layer.md",
+      "title": "Vault Layer",
+      "url": "https://docs.curveyield.com/architecture/vault-layer.md",
+      "bytes": 4436,
+      "sha256": "fcf73f04ec6d3f755cb32545d4ab015b74c9e5ffb517719c73d725dddb0ffdb6"
+    },
+    {
+      "path": "docs/architecture/credit-layer.md",
+      "title": "Credit Layer",
+      "url": "https://docs.curveyield.com/architecture/credit-layer.md",
+      "bytes": 6391,
+      "sha256": "f2a945d78a3c6ea4b521e1dfaecd85ae9799f4251ecd9464bd2e24dc52925a67"
+    },
+    {
+      "path": "docs/architecture/cross-chain-layer.md",
+      "title": "Cross-Chain Layer",
+      "url": "https://docs.curveyield.com/architecture/cross-chain-layer.md",
+      "bytes": 4162,
+      "sha256": "0c301977a03667464ef34430412c8439558cb77ac063fa6eda6708df1fa15764"
+    },
+    {
+      "path": "docs/architecture/governance-and-automation.md",
+      "title": "Governance and Automation",
+      "url": "https://docs.curveyield.com/architecture/governance-and-automation.md",
+      "bytes": 4268,
+      "sha256": "39b55d7c13090a6590481de0314fd25fe429c39f406b61c2dc3a2524e4d72d7c"
+    },
+    {
+      "path": "docs/products/curveyield-dex.md",
+      "title": "CurveYield DEX",
+      "url": "https://docs.curveyield.com/products/curveyield-dex.md",
+      "bytes": 8834,
+      "sha256": "95b5a0b1c2985ff13e72912dbb456f3d3b1ed95b9b8ede8735a679bd36925dee"
+    },
+    {
+      "path": "docs/products/curveyield-pools.md",
+      "title": "CurveYield Pools",
+      "url": "https://docs.curveyield.com/products/curveyield-pools.md",
+      "bytes": 3215,
+      "sha256": "9008a877b6f2c087505e2d9deb3b34719d71b253391c1b933292148ec422b375"
+    },
+    {
+      "path": "docs/products/stakedao-boosthub.md",
+      "title": "StakeDAO BoostHub",
+      "url": "https://docs.curveyield.com/products/stakedao-boosthub.md",
+      "bytes": 6066,
+      "sha256": "4ee369e222862982a685cce15e21e43cd6872779adbd16cbb8f265884c0b68b1"
+    },
+    {
+      "path": "docs/products/yield-vaults.md",
+      "title": "Yield Vaults",
+      "url": "https://docs.curveyield.com/products/yield-vaults.md",
+      "bytes": 5129,
+      "sha256": "17c387c3e689102d4059f3989c65eadcbb11c483d03d0883846e9171e5b63d76"
+    },
+    {
+      "path": "docs/products/protocol-owned-liquidity.md",
+      "title": "Protocol-Owned Liquidity",
+      "url": "https://docs.curveyield.com/products/protocol-owned-liquidity.md",
+      "bytes": 5210,
+      "sha256": "6399952e7a09876568951298678b2f46ebff832d1d66d78d850a5b63dd81b48c"
+    },
+    {
+      "path": "docs/products/partner-liquidity-services.md",
+      "title": "Partner Liquidity Services",
+      "url": "https://docs.curveyield.com/products/partner-liquidity-services.md",
+      "bytes": 4720,
+      "sha256": "6e9bb9e629f40d05abc9a5f39cc89cec0816e70f19b2c4cfa2a7de80effcddd3"
+    },
+    {
+      "path": "docs/products/cyusd-and-credit-systems.md",
+      "title": "cyUSD and Credit Systems",
+      "url": "https://docs.curveyield.com/products/cyusd-and-credit-systems.md",
+      "bytes": 4995,
+      "sha256": "751a9e24e7b1e0d7c761f6f2b5bc4f47015fdd19b62ecf81b8c918c1bc9b5aab"
+    },
+    {
+      "path": "docs/products/product-archive.md",
+      "title": "Product Archive",
+      "url": "https://docs.curveyield.com/products/product-archive.md",
+      "bytes": 2219,
+      "sha256": "09b060ea6cf2ef395b4dd393c573d93e99104352d3ed33e69f1377549191355a"
+    },
+    {
+      "path": "docs/economics/revenue-and-tokenomics.md",
+      "title": "Revenue and Tokenomics",
+      "url": "https://docs.curveyield.com/economics/revenue-and-tokenomics.md",
+      "bytes": 4684,
+      "sha256": "c627ebf034e119af6493c665bddc9d25a0688cc0119c9c53f90336aa40a1109b"
+    },
+    {
+      "path": "docs/reference/contracts.md",
+      "title": "Contracts",
+      "url": "https://docs.curveyield.com/reference/contracts.md",
+      "bytes": 8056,
+      "sha256": "774af7a560ba5b073c9738af5bf32637c34138b95552c89a146fe1533c3d3a72"
+    },
+    {
+      "path": "docs/reference/product-status.md",
+      "title": "Product Status",
+      "url": "https://docs.curveyield.com/reference/product-status.md",
+      "bytes": 5575,
+      "sha256": "3856aba6c5281bf5e168c45fe337b54976f6aea41d560bb91a745e0e9dd57361"
+    },
+    {
+      "path": "docs/reference/risks.md",
+      "title": "Risks",
+      "url": "https://docs.curveyield.com/reference/risks.md",
+      "bytes": 4359,
+      "sha256": "f87abf43c037ada7646f363ec1d332dff9ed20c59a378af4fe283677ff42499d"
+    }
+  ]
+}
