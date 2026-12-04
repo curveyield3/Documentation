@@ -2,6 +2,10 @@
 
 Public documentation from [docs.curveyield.com](https://docs.curveyield.com/), mirrored on December 4, 2026. The Markdown pages below use the site's own exports. Their original links, notices, dates and product-status labels are preserved; they are not fresh deployment attestations.
 
+## Protocol overview
+
+**[CurveYield protocol feature index](PROTOCOL-FEATURES.md)** — 44 product, infrastructure and governance features, with brief descriptions and public status references.
+
 ## Documentation pages
 
 
