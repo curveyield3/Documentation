@@ -9,6 +9,8 @@
 
 ## Read a frozen balance
 
-A report describes balances as of a particular snapshot. It replaces the previous accepted balance for that source rather than adding the same holdings again. Check when it was published. An ordinary bridge escrow balance does not count as frozen, and a burn waiting to complete is not permanent custody. Sending tokens to a Freezer or Burner is not a way to withdraw from the CYDx vault.
+A remote Freezer can receive tokens before the MegaFreezer reflects them. Check the time of the latest accepted report. Each report replaces the previous total for that source. If one report shows 100 CYDx and the next shows 110, the MegaFreezer counts 110 for that source, not 210.
+
+A share locked in bridge escrow still backs an external share, so it does not count as frozen. A share waiting for the Burner to finish is not counted as permanent custody either. To withdraw assets from the vault, use the vault’s redemption route, not the Freezer or Burner.
 
 [CYDx](README.md) · [Freezer relay and canonical accounting](https://github.com/curveyield3/CurveYield-Chain/blob/main/docs/dvn-data-relay-v8.md)

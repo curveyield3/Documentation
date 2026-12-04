@@ -1,6 +1,6 @@
 # CurveYield documentation
 
-CurveYield gives you several ways to put assets to work. Deposit in a vault to use an existing strategy, build a vault of your own, or use the exchange to swap tokens and supply liquidity. CurveYield Chain is the network that runs the native versions of these systems. CYDx is a share in a separate vault backed by wrapped CYD.
+Deposit in a CurveYield vault if you want to use an existing strategy. Use CurveYield Markets if you want to build a vault and choose where it deposits. Use the DEX to swap tokens or supply liquidity. You don’t need to make a vault deposit to swap.
 
 ## Choose what you want to do
 
@@ -17,7 +17,7 @@ CurveYield gives you several ways to put assets to work. Deposit in a vault to u
 
 ## CurveYield Security: reading path
 
-Start with [how CurveYield reviews contracts](../docs/safety.md). The existing public pages go into more detail in this order:
+Start with [how CurveYield reviews contracts](../docs/safety.md). If you’re checking a product before using it, compare its deployed version with the scope and revision in the relevant report in the [audit releases](https://github.com/curveyield3/Audits). To follow the review process itself, read these pages in order:
 
 1. [Deep Assurance, specialist reviewers and oversight](../docs/safety/overview.md)
 2. [Scope, threat modeling and code review](../docs/safety/scope-threat-modeling-code-review.md)

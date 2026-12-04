@@ -15,7 +15,7 @@ The public product page describes Base. CurveYield Chain has its own contracts. 
 ## In this section
 
 - [Swapping and removing liquidity](swaps-and-liquidity.md)
-- [Pool types and rate providers](pool-types.md)
+- [Choosing a pool type and creating a pool](pool-types.md)
 - [Partner pools and incentives](partner-pools.md)
 - [Technical reference: hooks and deployments](hooks-and-deployments.md)
 
