@@ -41,12 +41,18 @@ Start with the [product status](docs/reference/product-status.md), [public contr
 | **Partner liquidity services** | Supports approved partner pool launches, dedicated frontends, fees, treasury liquidity, and possible vault or credit integrations. | Programs and revenue terms are approval-dependent. [Partner Liquidity Services](docs/products/partner-liquidity-services.md) |
 | **Gauges, emissions, and bribe efficiency** | Governance tools and policies for rewarding approved pools and supporting liquidity incentives where eligibility and economic conditions are met. | Policies and planned infrastructure are distinct; not every pool earns incentives. [DEX](docs/products/curveyield-dex.md) · [Product status](docs/reference/product-status.md) |
 
-## Lending, markets, and stable liquidity
+## CurveYield Markets
+
+CurveYield’s Morpho markets and vaults fork is its own lending product. The protocol contracts and the market discovery interface are separate parts of the product.
 
 | Feature | What it does | Status and reference |
 |---|---|---|
 | **CurveYield Markets — Morpho markets and vaults fork** | CurveYield’s own Morpho-based lending stack: isolated markets for supplying and borrowing assets, plus vault factories and adapters that let vaults allocate across approved markets. This is a separate deployment, not simply a frontend for upstream Morpho. | Public Fraxtal reference and native CurveYield Chain deployment records. [Markets stack](https://github.com/curveyield3/CurveYield-Chain/blob/main/Markets/README-v1.md) · [Lending contract registry](https://github.com/curveyield3/CurveYield-Chain/blob/main/docs/contract-registry-v1.md#lending-markets-14) |
 | **CurveYield Markets discovery and credit tooling** | The discovery interface helps users find and compare lending opportunities. The fork’s supporting contracts provide protected-vault factories, interest-rate models, market governance and fee routing. These are distinct from vault strategies that use third-party Morpho markets. | Public [market discovery project](https://github.com/curveyield3/Smart-Contracts/tree/main/CurveYield%20Markets) and [native stack](https://github.com/curveyield3/CurveYield-Chain/blob/main/Markets/README-v1.md); availability varies by market and network. |
+## Other credit and stable liquidity
+
+| Feature | What it does | Status and reference |
+|---|---|---|
 | **Yield-bearing collateral and risk controls** | Makes eligible vault shares or productive assets useful as collateral. Market-specific oracles, rates, caps, LTVs and liquidation behavior govern risk. | Route-specific design and integrations; review each market. [Credit Layer](docs/architecture/credit-layer.md) |
 | **cyUSD stable-liquidity stack** | Stable-liquidity token and a family of potential staking/compounding, peg-support and borrowing products. A token address does not imply the entire support stack is enabled, or that a given market currently supports it. | Mixed; public token reference, market-specific support. [cyUSD and Credit](docs/products/cyusd-and-credit-systems.md) |
 | **External credit integrations** | Morpho, Euler-style, f(x)/fxMINT and Curve LlamaLend-style systems supply different strategy and credit primitives where approved. | Integrated or considered by route, not a claim of universal availability. [Integrated systems](docs/products/cyusd-and-credit-systems.md#integrated-systems) |
