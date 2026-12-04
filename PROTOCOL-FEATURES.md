@@ -1,5 +1,7 @@
 # CurveYield protocol feature index
 
+For product guides and technical reference, start with the [current CurveYield documentation](guide/README.md).
+
 **Snapshot:** December 4, 2026. This is an orientation map, not a deployment registry, a guarantee of returns, or a recommendation to deposit. It combines the [public docs mirror](README.md) with newer public CurveYield repository evidence and owner-confirmed product scope. The mirror is an archival copy and may describe products or policies omitted from this index. Where the older site and newer repositories have different scopes, this index distinguishes them rather than treating all routes or networks as interchangeable.
 
 - **Deployed reference:** the cited source lists a production contract or product. It does not establish current liquidity, uptime, eligibility, or that every feature is enabled.

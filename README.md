@@ -1,12 +1,16 @@
 # CurveYield Documentation
 
-Public documentation from [docs.curveyield.com](https://docs.curveyield.com/), mirrored on December 4, 2026. The Markdown pages below use the site's own exports. Their original links, notices, dates and product-status labels are preserved; they are not fresh deployment attestations. For owner-confirmed current product scope, use the feature index below.
+The [current CurveYield documentation](guide/README.md) is the starting point for using the protocol. It updates the product descriptions where the original site is out of date and links to the public pages that still apply.
+
+The archival export from [docs.curveyield.com](https://docs.curveyield.com/), mirrored on December 4, 2026. The Markdown pages below use the site's own exports. Their original links, notices, dates and product-status labels are preserved; they are not fresh deployment attestations. For owner-confirmed current product scope, use the feature index below.
 
 ## Protocol overview
 
 **[CurveYield protocol feature index](PROTOCOL-FEATURES.md)** — 42 entries, with expanded sections for Markets, CYDx and Security.
 
 ## Documentation pages
+
+The links below are the original GitBook export. Some pages describe retired features or earlier designs. Use the [current guide](guide/README.md) for today's product scope. The [hidden-section archive](HIDDEN-DOCS-INFO.md) is also preserved separately.
 
 
 ### Overview
