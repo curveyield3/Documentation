@@ -10,6 +10,8 @@ Compare the chain, exact asset address, and identity of the destination. For a l
 
 Choose the opportunity and check the connection details. The vault must support the destination's interface and deposit token. Set the permitted allocation and complete any approval or delay the vault requires. Connecting the destination makes it eligible for allocation; funds stay where they are until an authorized allocation moves them.
 
-If the destination is missing or cannot be connected, check that it has a supported adapter mode. A matching token symbol alone does not make a destination compatible.
+## When a listing can’t be connected
+
+First check the vault’s network and deposit token address. If those match the listing but the app still does not offer a connection, check whether allocation is enabled for that destination on that deployment. The index can show an opportunity before the vault has an adapter that can deposit into it. If the connection is pending, check whether a cap change is waiting for approval or a timelock rather than trying to connect it again.
 
 [Build a vault](build-a-vault.md) · [Technical adapter reference](omni-adapter.md) · [CurveYield Markets](README.md)

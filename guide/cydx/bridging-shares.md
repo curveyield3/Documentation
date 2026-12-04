@@ -1,6 +1,6 @@
 # Bridging CYDx shares
 
-The native reverse bridge links CYDx on CurveYield Chain to its Arbitrum representation. Going out, it holds canonical shares in escrow and issues the corresponding external shares. Returning, it removes the external representation and releases canonical shares. Ordinary transfers preserve the underlying position.
+The native reverse bridge links CYDx on CurveYield Chain to its Arbitrum representation. Going out, it holds canonical shares in escrow and issues the corresponding external shares. On an ordinary return, the bridge burns the Arbitrum token and releases the matching canonical share from escrow. “Burn” on the Arbitrum receipt does not mean the canonical share was destroyed. The [Burner](freezer-and-burner.md) uses a separate path that destroys the matching canonical shares after the bridge completes, without withdrawing the backing wCYD.
 
 ## Before moving shares
 
